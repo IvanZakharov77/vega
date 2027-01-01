@@ -23,8 +23,114 @@ RHVoice, NVDA Controller Client, Python и библиотеки) принадл�
 
 Связь с автором: craftio.dev@gmail.com
 
+================================================================================
+ENGLISH
 
-English summary: Vega is proprietary software by Ivan Zakharov. You may download the
-official installer and use Vega for free. Copying, modifying, redistributing, selling or
-reverse engineering the program or its source code requires the author's written permission.
-Third-party components remain under their own licenses (see installer/THIRD-PARTY.md).
+Vega, a voice assistant for blind and visually impaired people
+Copyright (c) 2026 Ivan Zakharov. All rights reserved.
+
+This program, its source code, its commands and answers, its guides and its installer
+belong to the author, Ivan Zakharov.
+
+You may download the Vega-Setup.exe installer free of charge from the official source,
+install Vega and use it on any number of your own computers.
+
+Without the author's written permission you may not:
+1. copy, modify, translate or publish the source code, in whole or in part;
+2. decompile or reverse engineer the program or recover its source code from the
+   installer or the installed files, except where the law expressly allows it;
+3. sell Vega, distribute modified copies of it, or present it as your own work;
+4. use the name "Vega" and its materials for a similar product.
+
+The program is provided "as is", without warranty of any kind. The author is not liable
+for any damage that may result from its use.
+
+Third-party components (Vosk speech recognition, Piper speech synthesis and its voices,
+RHVoice, NVDA Controller Client, Python and libraries) belong to their authors and are
+distributed under their own licenses.
+
+Contact: craftio.dev@gmail.com
+
+================================================================================
+УКРАЇНСЬКА
+
+Вега, голосовий помічник для незрячих і слабозорих людей
+Copyright (c) 2026 Іван Захаров (Ivan Zakharov). Усі права захищені.
+
+Програма, її вихідний код, команди й відповіді, інструкції та інсталятор належать
+автору, Івану Захарову.
+
+Дозволено безкоштовно завантажувати інсталятор Vega-Setup.exe з офіційного джерела,
+встановлювати Вегу й користуватися нею на будь-якій кількості своїх комп'ютерів.
+
+Без письмового дозволу автора заборонено:
+1. копіювати, змінювати, перекладати або публікувати вихідний код повністю чи частково;
+2. розбирати програму або відновлювати її вихідний код з інсталятора чи встановлених
+   файлів, крім випадків, коли закон прямо це дозволяє;
+3. продавати Вегу, поширювати її змінені копії або видавати її за свою розробку;
+4. використовувати назву «Вега» (Vega) та її матеріали для схожого продукту.
+
+Програма надається «як є», без будь-яких гарантій. Автор не відповідає за шкоду,
+що може виникнути під час її використання.
+
+Сторонні компоненти належать їхнім авторам і поширюються за власними ліцензіями.
+
+Зв'язок з автором: craftio.dev@gmail.com
+
+================================================================================
+DEUTSCH
+
+Vega, ein Sprachassistent für blinde und sehbehinderte Menschen
+Copyright (c) 2026 Ivan Zakharov. Alle Rechte vorbehalten.
+
+Das Programm, sein Quellcode, seine Befehle und Antworten, die Anleitungen und das
+Installationsprogramm gehören dem Autor, Ivan Zakharov.
+
+Sie dürfen das Installationsprogramm Vega-Setup.exe kostenlos aus der offiziellen Quelle
+herunterladen, Vega installieren und auf beliebig vielen eigenen Computern nutzen.
+
+Ohne schriftliche Erlaubnis des Autors ist es nicht erlaubt:
+1. den Quellcode ganz oder teilweise zu kopieren, zu ändern, zu übersetzen oder zu
+   veröffentlichen;
+2. das Programm zu dekompilieren oder seinen Quellcode aus dem Installationsprogramm oder
+   den installierten Dateien wiederherzustellen, soweit das Gesetz es nicht ausdrücklich
+   erlaubt;
+3. Vega zu verkaufen, veränderte Kopien zu verbreiten oder als eigene Arbeit auszugeben;
+4. den Namen „Vega“ und seine Materialien für ein ähnliches Produkt zu verwenden.
+
+Das Programm wird ohne jede Gewährleistung bereitgestellt. Der Autor haftet nicht für
+Schäden, die durch seine Nutzung entstehen.
+
+Komponenten Dritter gehören ihren Autoren und unterliegen ihren eigenen Lizenzen.
+
+Kontakt: craftio.dev@gmail.com
+
+================================================================================
+ITALIANO
+
+Vega, assistente vocale per persone cieche e ipovedenti
+Copyright (c) 2026 Ivan Zakharov. Tutti i diritti riservati.
+
+Il programma, il suo codice sorgente, i comandi e le risposte, le guide e il programma
+di installazione appartengono all'autore, Ivan Zakharov.
+
+È consentito scaricare gratuitamente il programma di installazione Vega-Setup.exe dalla
+fonte ufficiale, installare Vega e usarla su qualsiasi numero di propri computer.
+
+Senza il permesso scritto dell'autore è vietato:
+1. copiare, modificare, tradurre o pubblicare il codice sorgente, in tutto o in parte;
+2. decompilare il programma o ricostruirne il codice sorgente dal programma di
+   installazione o dai file installati, salvo nei casi espressamente consentiti dalla legge;
+3. vendere Vega, distribuirne copie modificate o presentarla come opera propria;
+4. usare il nome «Vega» e i suoi materiali per un prodotto simile.
+
+Il programma è fornito «così com'è», senza alcuna garanzia. L'autore non è responsabile
+per eventuali danni derivanti dal suo utilizzo.
+
+I componenti di terze parti appartengono ai rispettivi autori e sono distribuiti secondo
+le proprie licenze.
+
+Contatto: craftio.dev@gmail.com
+
+================================================================================
+In case of any difference between the language versions, the English text applies.
