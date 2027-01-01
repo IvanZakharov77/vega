@@ -138,6 +138,7 @@ section{padding:28px 0}h2{font-size:28px;margin:0 0 18px}
 .grid li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
 .doc h2{font-size:24px;margin-top:34px}.doc ul{padding-left:22px}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:12px 0 22px;font-size:17px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--card)}code{background:var(--card);padding:1px 6px;border-radius:6px;word-break:break-all}.doc h3{font-size:21px;margin-top:26px}
 footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:16px}
 footer a{margin-right:16px}"""
 
@@ -148,12 +149,13 @@ def page(code, prefix, title, body, t):
             '<title>{title}</title><meta name="description" content="{desc}"><style>{css}</style></head><body>\n'
             '<div class="wrap"><header class="top"><a class="brand" href="{home}"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Inna Talk</a>'
             '<nav class="lang" aria-label="Language">{nav}</nav></header>\n<main>\n{body}\n</main>\n'
-            '<footer>{author} · <a href="mailto:{mail}">{mail}</a><br><a href="{home}">Inna Talk</a><a href="privacy.html">{priv}</a>'
+            '<footer>{author} · <a href="mailto:{mail}">{mail}</a><br><a href="{home}">Inna Talk</a><a href="guide.html">{gd}</a><a href="privacy.html">{priv}</a>'
             '<a href="https://github.com/IvanZakharov77/vega/blob/main/LICENSE">{lic}</a></footer></div>\n</body></html>\n').format(
             code=code, title=html.escape(title), desc=html.escape(t["tagline"]), css=CSS, home=home, nav=nav, body=body,
-            author=html.escape(t["author"]), mail=MAIL, priv=html.escape(t["privacy"]), lic=html.escape(t["license"]))
+            author=html.escape(t["author"]), mail=MAIL, priv=html.escape(t["privacy"]), lic=html.escape(t["license"]), gd=html.escape(t["guide"]))
 
 e = html.escape
+XL = {"ru":("Полная инструкция на сайте","Как подключить Gemini","Как подключить Телеграм"),"uk":("Повна інструкція на сайті","Як підключити Gemini","Як підключити Телеграм"),"en":("Full guide on this site","How to connect Gemini","How to connect Telegram"),"de":("Vollständige Anleitung","Gemini verbinden","Telegram verbinden"),"it":("Guida completa","Come collegare Gemini","Come collegare Telegram")}
 for code, name, path in LANGS:
     t = T[code]
     prefix = "../" if path else ""
@@ -161,13 +163,14 @@ for code, name, path in LANGS:
     os.makedirs(d, exist_ok=True)
     body = ('<section class="hero"><h1>{h}</h1><p class="lead">{tag}</p><a class="btn" href="{dl}">{dlt}</a><p class="note">{note}</p></section>'
             '<section><h2>{what}</h2><ul class="grid">{feat}</ul><p class="note">{langs}</p></section>'
-            '<section><div class="panel"><h2>{guide}</h2><p>{gt}{gl}</p></div></section>'
+            '<section><div class="panel"><h2>{guide}</h2><p>{gt}{gl}</p><ul><li><a href="guide.html">{g1}</a></li><li><a href="gemini.html">{g2}</a></li><li><a href="telegram.html">{g3}</a></li></ul></div></section>'
             '<section><div class="panel"><h2>{priv}</h2><p><a href="privacy.html">{priv}</a></p><h2>{lic}</h2><p>{free} <a href="https://github.com/IvanZakharov77/vega/blob/main/LICENSE">LICENSE</a></p>'
             '<h2>{contact}</h2><p><a href="mailto:{mail}">{mail}</a></p></div></section>').format(
         h=e(t["title"]), tag=e(t["tagline"]), dl=DL, dlt=e(t["download"]), note=e(t["dlnote"]), what=e(t["what"]),
         feat="".join("<li>{}</li>".format(e(f)) for f in t["features"]), langs=e(t["langs_now"]), guide=e(t["guide"]),
         gt=e(t["guidetext"]), gl=(' <a href="{}">{}</a>'.format(PDF, e(t["guidelink"])) if t["guidelink"] else ""),
-        priv=e(t["privacy"]), lic=e(t["license"]), free=e(t["free"]), contact=e(t["contact"]), mail=MAIL)
+        priv=e(t["privacy"]), lic=e(t["license"]), free=e(t["free"]), contact=e(t["contact"]), mail=MAIL,
+        g1=e(XL[code][0]), g2=e(XL[code][1]), g3=e(XL[code][2]))
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(code, prefix, t["title"], body, t))
     pb = '<div class="doc"><p><a href="index.html">{}</a></p>\n<h1>{}</h1>\n<p>{}</p>\n'.format(e(t["back"]), e(t["p_title"]), e(t["p_date"]))
     for h, paras in t["p"]:
@@ -177,4 +180,80 @@ for code, name, path in LANGS:
         else:
             pb += "".join("<p>{}</p>\n".format(e(x)) for x in paras)
     open(os.path.join(d, "privacy.html"), "w", encoding="utf-8").write(page(code, prefix, t["p_title"], pb + "</div>", t))
+
+import re
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "src")
+X = {
+ "ru": dict(docs="Инструкции", guide_t="Полная инструкция", gem_t="Как подключить Gemini", tg_t="Как подключить Телеграм", note_en=""),
+ "uk": dict(docs="Інструкції", guide_t="Повна інструкція", gem_t="Як підключити Gemini", tg_t="Як підключити Телеграм", note_en=""),
+ "en": dict(docs="Guides", guide_t="Full guide", gem_t="How to connect Gemini", tg_t="How to connect Telegram", note_en=""),
+ "de": dict(docs="Anleitungen", guide_t="Vollständige Anleitung", gem_t="Gemini verbinden", tg_t="Telegram verbinden", note_en="Die deutsche Anleitung erscheint mit der deutschen Version von Inna. Bis dahin steht hier die englische."),
+ "it": dict(docs="Guide", guide_t="Guida completa", gem_t="Come collegare Gemini", tg_t="Come collegare Telegram", note_en="La guida in italiano arriverà con la versione italiana di Inna. Fino ad allora qui c'è quella inglese."),
+}
+
+def inline(s):
+    out, pos = [], 0
+    for m in re.finditer(r"`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)|(https?://[^\s<>()«»]+[^\s<>()«».,;:!?])", s):
+        out.append(html.escape(s[pos:m.start()]))
+        if m.group(1): out.append("<code>{}</code>".format(html.escape(m.group(1))))
+        elif m.group(2): out.append('<a href="{}">{}</a>'.format(html.escape(m.group(3)), html.escape(m.group(2))))
+        else: out.append('<a href="{0}">{0}</a>'.format(html.escape(m.group(4))))
+        pos = m.end()
+    out.append(html.escape(s[pos:]))
+    return "".join(out)
+
+def md(text):
+    lines = [l for l in text.replace("\r", "").split("\n") if "{{VERSION}}" not in l]
+    h, i, n = [], 0, 0
+    while i < len(lines):
+        l = lines[i].rstrip()
+        if not l.strip(): i += 1; continue
+        m = re.match(r"^(#{1,4}) (.+)$", l)
+        if m:
+            n += 1; lvl = len(m.group(1))
+            h.append('<h{0} id="s{1}">{2}</h{0}>'.format(lvl, n, inline(m.group(2)))); i += 1; continue
+        if l.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+                if not all(re.match(r"^:?-+:?$", c) for c in cells): rows.append(cells)
+                i += 1
+            h.append('<div class="tbl"><table><thead><tr>{}</tr></thead><tbody>{}</tbody></table></div>'.format(
+                "".join("<th>{}</th>".format(inline(c)) for c in rows[0]),
+                "".join("<tr>{}</tr>".format("".join("<td>{}</td>".format(inline(c)) for c in r)) for r in rows[1:])))
+            continue
+        if re.match(r"^(- |\d+\. )", l):
+            tag = "ol" if re.match(r"^\d+\. ", l) else "ul"; items = []
+            while i < len(lines) and re.match(r"^(- |\d+\. )", lines[i]):
+                items.append(re.sub(r"^(- |\d+\. )", "", lines[i].rstrip())); i += 1
+            h.append("<{0}>{1}</{0}>".format(tag, "".join("<li>{}</li>".format(inline(x)) for x in items))); continue
+        if l.startswith(">"):
+            buf = []
+            while i < len(lines) and lines[i].startswith(">"):
+                buf.append(lines[i].lstrip("> ").rstrip()); i += 1
+            h.append('<div class="panel">{}</div>'.format("".join("<p>{}</p>".format(inline(x)) for x in buf if x))); continue
+        buf = []
+        while i < len(lines) and lines[i].strip() and not re.match(r"^(#{1,4} |\||- |\d+\. |>)", lines[i]):
+            buf.append(lines[i].strip()); i += 1
+        h.append("<p>{}</p>".format("<br>".join(inline(x) for x in buf)))
+    return "\n".join(h)
+
+def src(code, name):
+    for c in (code, "en"):
+        f = os.path.join(SRC, c, name)
+        if os.path.exists(f): return open(f, encoding="utf-8-sig").read(), c
+    return "", "en"
+
+for code, lname, path in LANGS:
+    t, x = T[code], X[code]
+    prefix = "../" if path else ""
+    d = os.path.join(OUT, path)
+    for fname, key, title in (("guide.md", "guide.html", x["guide_t"]), ("gemini.md", "gemini.html", x["gem_t"]), ("telegram.md", "telegram.html", x["tg_t"])):
+        text, used = src(code, fname)
+        body = '<div class="doc"><p><a href="index.html">{}</a></p>\n'.format(html.escape(t["back"]))
+        if used != code and x["note_en"]:
+            body += '<p class="note">{}</p>\n'.format(html.escape(x["note_en"]))
+        body += '<div lang="{}">{}</div></div>'.format(used, md(text))
+        open(os.path.join(d, key), "w", encoding="utf-8").write(page(code, prefix, title, body, t))
+
 open(os.path.join(OUT, ".nojekyll"), "w").close()
