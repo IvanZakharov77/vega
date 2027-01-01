@@ -24,6 +24,8 @@ A window with the Terms of Service may appear. Check the box "I acknowledge…" 
 
 At the top right, click the blue "Create API key" button.
 
+![The API Keys page, the Create API key button at the top right](img/gemini-1.png)
+
 ## Step 5. Choose a project
 
 The "Create a new key" window opens.
@@ -32,9 +34,14 @@ The "Create a new key" window opens.
 - In the "Choose an imported project" box, choose any project from the list.
 - If the list is empty, choose "Create project", type the name Inna and click "Create". The project appears in the box.
 
+![The Create a new key window](img/gemini-2.png)
+![The project list with Create project](img/gemini-3.png)
+
 ## Step 6. Copy the key
 
 Click "Create key". The "API key details" window opens with the key. Click the "Copy key" button at the bottom. The key is now copied.
+
+![The API key details window with the Copy key button (the key is hidden)](img/gemini-4.png)
 
 ## Step 7. Paste the key into the installer
 

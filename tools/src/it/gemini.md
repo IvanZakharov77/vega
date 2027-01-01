@@ -24,6 +24,8 @@ Può comparire una finestra con i termini di servizio (Terms of Service). Metti 
 
 In alto a destra premi il pulsante blu «Create API key» (Crea chiave).
 
+![Pagina API Keys, in alto a destra il pulsante Create API key](img/gemini-1.png)
+
 ## Passo 5. Scegli un progetto
 
 Si apre la finestra «Create a new key».
@@ -32,9 +34,14 @@ Si apre la finestra «Create a new key».
 - Nel campo «Choose an imported project» (Scegli un progetto) scegli un progetto qualsiasi dall'elenco.
 - Se l'elenco è vuoto, scegli «Create project» (Crea progetto), scrivi il nome Inna e premi «Create». Il progetto compare nel campo.
 
+![Finestra Create a new key](img/gemini-2.png)
+![Elenco dei progetti con Create project](img/gemini-3.png)
+
 ## Passo 6. Copia la chiave
 
 Premi «Create key» (Crea chiave). Si apre la finestra «API key details» con la chiave. Premi in basso il pulsante «Copy key» (Copia chiave). La chiave è copiata.
+
+![Finestra API key details con Copy key (chiave nascosta)](img/gemini-4.png)
 
 ## Passo 7. Incolla la chiave
 

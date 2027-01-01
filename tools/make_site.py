@@ -138,7 +138,7 @@ section{padding:28px 0}h2{font-size:28px;margin:0 0 18px}
 .grid li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
 .doc h2{font-size:24px;margin-top:34px}.doc ul{padding-left:22px}
-.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:12px 0 22px;font-size:17px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--card)}code{background:var(--card);padding:1px 6px;border-radius:6px;word-break:break-all}.doc h3{font-size:21px;margin-top:26px}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:12px 0 22px;font-size:17px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--card)}code{background:var(--card);padding:1px 6px;border-radius:6px;word-break:break-all}.doc h3{font-size:21px;margin-top:26px}figure{margin:14px 0 24px}figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
 footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:16px}
 footer a{margin-right:16px}"""
 
@@ -202,7 +202,7 @@ def inline(s):
     out.append(html.escape(s[pos:]))
     return "".join(out)
 
-def md(text):
+def md(text, prefix=""):
     lines = [l for l in text.replace("\r", "").split("\n") if "{{VERSION}}" not in l]
     h, i, n = [], 0, 0
     while i < len(lines):
@@ -212,6 +212,9 @@ def md(text):
         if m:
             n += 1; lvl = len(m.group(1))
             h.append('<h{0} id="s{1}">{2}</h{0}>'.format(lvl, n, inline(m.group(2)))); i += 1; continue
+        mi = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", l)
+        if mi:
+            h.append('<figure><img src="{}{}" alt="{}" loading="lazy"></figure>'.format(prefix, html.escape(mi.group(2)), html.escape(mi.group(1)))); i += 1; continue
         if l.startswith("|"):
             rows = []
             while i < len(lines) and lines[i].startswith("|"):
@@ -253,7 +256,7 @@ for code, lname, path in LANGS:
         body = '<div class="doc"><p><a href="index.html">{}</a></p>\n'.format(html.escape(t["back"]))
         if used != code and x["note_en"]:
             body += '<p class="note">{}</p>\n'.format(html.escape(x["note_en"]))
-        body += '<div lang="{}">{}</div></div>'.format(used, md(text))
+        body += '<div lang="{}">{}</div></div>'.format(used, md(text, prefix))
         open(os.path.join(d, key), "w", encoding="utf-8").write(page(code, prefix, title, body, t))
 
 open(os.path.join(OUT, ".nojekyll"), "w").close()

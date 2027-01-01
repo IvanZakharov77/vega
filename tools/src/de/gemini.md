@@ -24,6 +24,8 @@ Es kann ein Fenster mit den Nutzungsbedingungen (Terms of Service) erscheinen. S
 
 Klicken Sie oben rechts auf die blaue Schaltfläche „Create API key“ (Schlüssel erstellen).
 
+![Seite API Keys, oben rechts die Schaltfläche Create API key](img/gemini-1.png)
+
 ## Schritt 5. Projekt wählen
 
 Das Fenster „Create a new key“ öffnet sich.
@@ -32,9 +34,14 @@ Das Fenster „Create a new key“ öffnet sich.
 - Im Feld „Choose an imported project“ (Projekt wählen) ein beliebiges Projekt aus der Liste wählen.
 - Ist die Liste leer, „Create project“ (Projekt erstellen) wählen, den Namen Inna eingeben und auf „Create“ klicken. Das Projekt erscheint im Feld.
 
+![Fenster Create a new key](img/gemini-2.png)
+![Projektliste mit Create project](img/gemini-3.png)
+
 ## Schritt 6. Schlüssel kopieren
 
 Klicken Sie auf „Create key“ (Schlüssel erstellen). Das Fenster „API key details“ mit dem Schlüssel öffnet sich. Klicken Sie unten auf „Copy key“ (Schlüssel kopieren). Der Schlüssel ist jetzt kopiert.
+
+![Fenster API key details mit Copy key (Schlüssel verdeckt)](img/gemini-4.png)
 
 ## Schritt 7. Schlüssel einfügen
 
