@@ -8,6 +8,18 @@ La chiave serve solo per la versione «Con Gemini». È una lunga sequenza di le
 - Un account Google (un indirizzo Gmail e la sua password). Se non hai Gmail, crealo su accounts.google.com con il pulsante «Crea account».
 - Questo computer, con il programma di installazione di Inna aperto (finestra «Chiave Gemini»).
 
+## Nel programma di installazione
+
+Nella pagina sulla versione di Inna scelga la versione con Gemini e clicchi «Avanti».
+
+![Pagina del programma di installazione: versione con Gemini (immagine dalla versione inglese)](img/installer/en-edition.png)
+
+Poi c'è una pagina sull'intelligenza artificiale. La legga, metta la spunta di averla letta e capita e clicchi «Avanti».
+
+![Pagina sull'intelligenza artificiale (immagine dalla versione inglese)](img/installer/en-warn.png)
+
+Si apre la pagina «Chiave Gemini». La lasci aperta e ottenga la chiave con i passi qui sotto.
+
 ## Passo 1. Apri il sito di Google
 
 Nel programma di installazione premi «Apri il sito di Google». Si apre il browser all'indirizzo https://aistudio.google.com/apikey. Se il browser non si apre, aprilo tu e scrivi questo indirizzo nella barra in alto.
@@ -46,6 +58,8 @@ Premi «Create key» (Crea chiave). Si apre la finestra «API key details» con 
 ## Passo 7. Incolla la chiave
 
 Torna al programma di installazione di Inna (sulla barra delle applicazioni in basso). Fai clic nel campo «Chiave» e premi insieme i tasti Ctrl e V. La chiave compare nel campo. Premi «Avanti». Il programma controlla da solo che la chiave sia giusta.
+
+![Pagina con il campo della chiave (chiave di esempio, immagine dalla versione inglese)](img/installer/en-key.png)
 
 ## Se qualcosa non funziona
 

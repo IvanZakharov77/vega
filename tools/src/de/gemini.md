@@ -8,6 +8,18 @@ Den Schlüssel brauchen Sie nur für die Version „Mit Gemini“. Er ist eine l
 - Ein Google-Konto (eine Gmail-Adresse und das Passwort). Wenn Sie kein Gmail haben, legen Sie auf accounts.google.com mit „Konto erstellen“ eins an.
 - Diesen Computer mit dem geöffneten Inna-Installationsprogramm (Fenster „Gemini-Schlüssel“).
 
+## Im Installationsprogramm
+
+Wählen Sie auf der Seite zur Version von Inna die Version mit Gemini und klicken Sie auf „Weiter“.
+
+![Seite des Installationsprogramms: Version mit Gemini (Bild aus der englischen Version)](img/installer/en-edition.png)
+
+Dann folgt eine Seite über künstliche Intelligenz. Lesen Sie sie, setzen Sie das Häkchen, dass Sie sie gelesen und verstanden haben, und klicken Sie auf „Weiter“.
+
+![Seite über künstliche Intelligenz (Bild aus der englischen Version)](img/installer/en-warn.png)
+
+Die Seite „Gemini-Schlüssel“ öffnet sich. Lassen Sie sie offen und holen Sie den Schlüssel mit den Schritten unten.
+
 ## Schritt 1. Google-Website öffnen
 
 Klicken Sie im Installationsprogramm auf „Google-Website öffnen“. Der Browser öffnet https://aistudio.google.com/apikey. Öffnet er sich nicht, starten Sie den Browser selbst und geben Sie diese Adresse oben ein.
@@ -46,6 +58,8 @@ Klicken Sie auf „Create key“ (Schlüssel erstellen). Das Fenster „API key 
 ## Schritt 7. Schlüssel einfügen
 
 Wechseln Sie zurück zum Inna-Installationsprogramm (in der Taskleiste unten). Klicken Sie in das Feld „Schlüssel“ und drücken Sie gleichzeitig Strg und V. Der Schlüssel erscheint im Feld. Klicken Sie auf „Weiter“. Das Installationsprogramm prüft selbst, ob der Schlüssel stimmt.
+
+![Seite mit dem Schlüsselfeld (Beispielschlüssel, Bild aus der englischen Version)](img/installer/en-key.png)
 
 ## Wenn etwas nicht klappt
 

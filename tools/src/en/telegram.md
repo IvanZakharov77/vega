@@ -26,6 +26,8 @@ During the Inna setup, the page "Connect Telegram to Inna?" opens.
 
 If you don't want to connect it now, uncheck the box. You can do it later (see below).
 
+![The Telegram page of the installer](img/installer/en-tg.png)
+
 ## Step 3. Get the code
 
 After setup, a small connection window opens. Check the phone number and click "Get code".
@@ -39,6 +41,20 @@ Telegram sends the code in a message from "Telegram": in the Telegram app on the
 If the Telegram account has a cloud password (two-step verification), the window asks for it. Type the password and click "Sign in" again.
 
 Done. After updates and restarts, Inna signs in to Telegram by herself.
+
+## Emergency card and family
+
+After the Telegram page the installer shows two more pages. Both are optional, but they can save a life.
+
+Emergency card. If the person feels unwell, they say: "Inna, I feel sick" or "Inna, call an ambulance". Inna says the emergency number and slowly reads the address and illnesses so they can be told to the dispatcher. Enter illnesses, allergies, medicines and the address (city, street, house, apartment). Everything stays on this computer only.
+
+![The emergency card page](img/installer/en-card.png)
+
+Family on Telegram. Enter up to four family members: a phone number with the country code, or a Telegram name starting with @. Inna first asks "Shall I tell your family?" and writes only after "yes".
+
+> Important: each of these family members must have Telegram too, or the message won't reach them. Ask them to install Telegram in advance.
+
+![The family on Telegram page](img/installer/en-rel.png)
 
 ## How to connect it later
 

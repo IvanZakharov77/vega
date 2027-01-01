@@ -8,6 +8,18 @@ You only need the key for the "With Gemini" version. It's a long string of lette
 - A Google account (a Gmail address and its password). If you don't have Gmail, create an account at accounts.google.com with the "Create account" button.
 - This computer, with the Inna installer open (the "Gemini key" window).
 
+## In the installer
+
+On the page that asks which version of Inna you want, choose the one with Gemini and click "Next".
+
+![Installer page: choosing the version with Gemini](img/installer/en-edition.png)
+
+Next comes a page about artificial intelligence. Read it, tick the box that you have read and understood it, and click "Next".
+
+![Installer page about artificial intelligence](img/installer/en-warn.png)
+
+The "Gemini key" page opens. Leave it open and get the key with the steps below.
+
 ## Step 1. Open the Google website
 
 In the installer window, click the "Open Google website" button. A browser opens at https://aistudio.google.com/apikey. If the browser doesn't open, open it yourself and type this address in the bar at the top.
@@ -46,6 +58,8 @@ Click "Create key". The "API key details" window opens with the key. Click the "
 ## Step 7. Paste the key into the installer
 
 Go back to the Inna installer window (on the taskbar at the bottom of the screen). Click in the "Key" box and press the Ctrl and V keys together. The key appears in the box. Click "Next". The installer checks that the key is correct.
+
+![Installer page with the key field (the key in the picture is a fake example)](img/installer/en-key.png)
 
 ## If something goes wrong
 

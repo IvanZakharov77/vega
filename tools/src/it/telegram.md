@@ -26,6 +26,8 @@ Durante l'installazione di Inna si apre la pagina «Collegare Telegram a Inna?»
 
 Se non vuoi collegarlo adesso, togli la spunta. Puoi farlo anche dopo (vedi sotto).
 
+![La pagina Telegram del programma di installazione (immagine dalla versione inglese)](img/installer/en-tg.png)
+
 ## Passo 3. Ricevi il codice
 
 Dopo l'installazione si apre una piccola finestra di collegamento. Controlla il numero e premi «Ricevi codice».
@@ -39,6 +41,20 @@ Telegram invia il codice in un messaggio da «Telegram»: nell'app Telegram sul 
 Se nell'account Telegram è attiva una password cloud (verifica in due passaggi), la finestra la chiede. Scrivi la password e premi di nuovo «Accedi».
 
 Fatto. Dopo aggiornamenti e riavvii Inna accede a Telegram da sola.
+
+## Scheda per le emergenze e familiari
+
+Dopo la pagina Telegram il programma di installazione mostra altre due pagine. Sono facoltative, ma possono salvare una vita.
+
+Scheda per le emergenze. Se la persona si sente male, dice: «Inna, sto male» oppure «Inna, chiama un'ambulanza». Inna dice il numero di emergenza e legge lentamente indirizzo e malattie, così si possono dettare all'operatore. Inserisca malattie, allergie, farmaci e l'indirizzo (città, via, numero civico, interno). Tutto resta solo su questo computer.
+
+![Pagina Scheda per le emergenze (immagine dalla versione inglese)](img/installer/en-card.png)
+
+Familiari su Telegram. Inserisca fino a quattro familiari: numero di telefono con prefisso internazionale o nome Telegram con @. Inna prima chiede «Avviso i familiari?» e scrive solo dopo il «sì».
+
+> Importante: ognuno di questi familiari deve avere Telegram, altrimenti il messaggio non arriva. Chieda loro di installare Telegram prima.
+
+![Pagina Familiari su Telegram (immagine dalla versione inglese)](img/installer/en-rel.png)
 
 ## Collegarlo in seguito
 

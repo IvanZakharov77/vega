@@ -26,6 +26,8 @@ Bei der Installation von Inna erscheint die Seite „Telegram mit Inna verbinden
 
 Wenn Sie es jetzt nicht verbinden möchten, entfernen Sie das Häkchen. Es geht auch später (siehe unten).
 
+![Die Telegram-Seite des Installationsprogramms (Bild aus der englischen Version)](img/installer/en-tg.png)
+
 ## Schritt 3. Code anfordern
 
 Nach der Installation öffnet sich ein kleines Verbindungsfenster. Prüfen Sie die Telefonnummer und klicken Sie auf „Code anfordern“.
@@ -39,6 +41,20 @@ Telegram schickt den Code als Nachricht von „Telegram“: in die Telegram-App 
 Wenn im Telegram-Konto ein Cloud-Passwort (zweistufige Bestätigung) eingerichtet ist, fragt das Fenster danach. Passwort eingeben und wieder auf „Anmelden“ klicken.
 
 Fertig. Nach Updates und Neustarts meldet sich Inna selbst bei Telegram an.
+
+## Notfallkarte und Angehörige
+
+Nach der Telegram-Seite zeigt das Installationsprogramm zwei weitere Seiten. Beide sind freiwillig, können aber Leben retten.
+
+Notfallkarte. Wenn es der Person schlecht geht, sagt sie: „Inna, mir geht es schlecht“ oder „Inna, ruf einen Krankenwagen“. Inna nennt die Notrufnummer und liest Adresse und Krankheiten langsam vor, damit man sie der Leitstelle sagen kann. Tragen Sie Krankheiten, Allergien, Medikamente und die Adresse ein (Ort, Straße, Hausnummer, Wohnung). Alles bleibt nur auf diesem Computer.
+
+![Seite Notfallkarte (Bild aus der englischen Version)](img/installer/en-card.png)
+
+Angehörige in Telegram. Tragen Sie bis zu vier Angehörige ein: Telefonnummer mit Ländervorwahl oder Telegram-Name mit @. Inna fragt zuerst „Soll ich Ihren Angehörigen Bescheid geben?“ und schreibt erst nach „ja“.
+
+> Wichtig: Jeder dieser Angehörigen muss ebenfalls Telegram haben, sonst kommt die Nachricht nicht an. Bitten Sie sie, Telegram vorher zu installieren.
+
+![Seite Angehörige in Telegram (Bild aus der englischen Version)](img/installer/en-rel.png)
 
 ## Später verbinden
 
