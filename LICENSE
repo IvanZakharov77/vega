@@ -1,18 +1,18 @@
-Вега (Vega), голосовой помощник для незрячих и слабовидящих людей
+Inna Talk (Inna), голосовой помощник для незрячих и слабовидящих людей
 Copyright (c) 2026 Иван Захаров (Ivan Zakharov). Все права защищены. All rights reserved.
 
 Эта программа, её исходный код, тексты команд и ответов, инструкции и установщик
 принадлежат автору, Ивану Захарову.
 
-Разрешено бесплатно скачивать готовый установщик Vega-Setup.exe из официального
-источника, устанавливать Вегу и пользоваться ею на любом количестве своих компьютеров.
+Разрешено бесплатно скачивать готовый установщик Inna-Talk-Setup.exe из официального
+источника, устанавливать программу и пользоваться ею на любом количестве своих компьютеров.
 
 Без письменного разрешения автора запрещено:
 1. копировать, изменять, переводить или публиковать исходный код целиком или частями;
 2. разбирать программу, восстанавливать её исходный код из установщика или из
    установленных файлов, кроме случаев, когда закон прямо разрешает это несмотря на запрет;
-3. продавать Вегу, распространять её изменённые копии или выдавать её за свою разработку;
-4. использовать название «Вега» (Vega) и её материалы для похожего продукта.
+3. продавать программу, распространять её изменённые копии или выдавать её за свою разработку;
+4. использовать название «Inna Talk» и её материалы для похожего продукта.
 
 Программа предоставляется «как есть», без каких-либо гарантий. Автор не отвечает за
 ущерб, который может возникнуть при её использовании.
@@ -26,21 +26,21 @@ RHVoice, NVDA Controller Client, Python и библиотеки) принадл�
 ================================================================================
 ENGLISH
 
-Vega, a voice assistant for blind and visually impaired people
+Inna Talk, a voice assistant for blind and visually impaired people
 Copyright (c) 2026 Ivan Zakharov. All rights reserved.
 
 This program, its source code, its commands and answers, its guides and its installer
 belong to the author, Ivan Zakharov.
 
-You may download the Vega-Setup.exe installer free of charge from the official source,
-install Vega and use it on any number of your own computers.
+You may download the Inna-Talk-Setup.exe installer free of charge from the official source,
+install Inna Talk and use it on any number of your own computers.
 
 Without the author's written permission you may not:
 1. copy, modify, translate or publish the source code, in whole or in part;
 2. decompile or reverse engineer the program or recover its source code from the
    installer or the installed files, except where the law expressly allows it;
-3. sell Vega, distribute modified copies of it, or present it as your own work;
-4. use the name "Vega" and its materials for a similar product.
+3. sell Inna Talk, distribute modified copies of it, or present it as your own work;
+4. use the name "Inna Talk" and its materials for a similar product.
 
 The program is provided "as is", without warranty of any kind. The author is not liable
 for any damage that may result from its use.
@@ -54,21 +54,21 @@ Contact: craftio.dev@gmail.com
 ================================================================================
 УКРАЇНСЬКА
 
-Вега, голосовий помічник для незрячих і слабозорих людей
+Inna Talk (Inna), голосовий помічник для незрячих і слабозорих людей
 Copyright (c) 2026 Іван Захаров (Ivan Zakharov). Усі права захищені.
 
 Програма, її вихідний код, команди й відповіді, інструкції та інсталятор належать
 автору, Івану Захарову.
 
-Дозволено безкоштовно завантажувати інсталятор Vega-Setup.exe з офіційного джерела,
-встановлювати Вегу й користуватися нею на будь-якій кількості своїх комп'ютерів.
+Дозволено безкоштовно завантажувати інсталятор Inna-Talk-Setup.exe з офіційного джерела,
+встановлювати програму й користуватися нею на будь-якій кількості своїх комп'ютерів.
 
 Без письмового дозволу автора заборонено:
 1. копіювати, змінювати, перекладати або публікувати вихідний код повністю чи частково;
 2. розбирати програму або відновлювати її вихідний код з інсталятора чи встановлених
    файлів, крім випадків, коли закон прямо це дозволяє;
-3. продавати Вегу, поширювати її змінені копії або видавати її за свою розробку;
-4. використовувати назву «Вега» (Vega) та її матеріали для схожого продукту.
+3. продавати програму, поширювати її змінені копії або видавати її за свою розробку;
+4. використовувати назву «Inna Talk» та її матеріали для схожого продукту.
 
 Програма надається «як є», без будь-яких гарантій. Автор не відповідає за шкоду,
 що може виникнути під час її використання.
@@ -80,14 +80,14 @@ Copyright (c) 2026 Іван Захаров (Ivan Zakharov). Усі права з
 ================================================================================
 DEUTSCH
 
-Vega, ein Sprachassistent für blinde und sehbehinderte Menschen
+Inna Talk, ein Sprachassistent für blinde und sehbehinderte Menschen
 Copyright (c) 2026 Ivan Zakharov. Alle Rechte vorbehalten.
 
 Das Programm, sein Quellcode, seine Befehle und Antworten, die Anleitungen und das
 Installationsprogramm gehören dem Autor, Ivan Zakharov.
 
-Sie dürfen das Installationsprogramm Vega-Setup.exe kostenlos aus der offiziellen Quelle
-herunterladen, Vega installieren und auf beliebig vielen eigenen Computern nutzen.
+Sie dürfen das Installationsprogramm Inna-Talk-Setup.exe kostenlos aus der offiziellen Quelle
+herunterladen, Inna Talk installieren und auf beliebig vielen eigenen Computern nutzen.
 
 Ohne schriftliche Erlaubnis des Autors ist es nicht erlaubt:
 1. den Quellcode ganz oder teilweise zu kopieren, zu ändern, zu übersetzen oder zu
@@ -95,8 +95,8 @@ Ohne schriftliche Erlaubnis des Autors ist es nicht erlaubt:
 2. das Programm zu dekompilieren oder seinen Quellcode aus dem Installationsprogramm oder
    den installierten Dateien wiederherzustellen, soweit das Gesetz es nicht ausdrücklich
    erlaubt;
-3. Vega zu verkaufen, veränderte Kopien zu verbreiten oder als eigene Arbeit auszugeben;
-4. den Namen „Vega“ und seine Materialien für ein ähnliches Produkt zu verwenden.
+3. Inna Talk zu verkaufen, veränderte Kopien zu verbreiten oder als eigene Arbeit auszugeben;
+4. den Namen „Inna Talk“ und seine Materialien für ein ähnliches Produkt zu verwenden.
 
 Das Programm wird ohne jede Gewährleistung bereitgestellt. Der Autor haftet nicht für
 Schäden, die durch seine Nutzung entstehen.
@@ -108,21 +108,21 @@ Kontakt: craftio.dev@gmail.com
 ================================================================================
 ITALIANO
 
-Vega, assistente vocale per persone cieche e ipovedenti
+Inna Talk, assistente vocale per persone cieche e ipovedenti
 Copyright (c) 2026 Ivan Zakharov. Tutti i diritti riservati.
 
 Il programma, il suo codice sorgente, i comandi e le risposte, le guide e il programma
 di installazione appartengono all'autore, Ivan Zakharov.
 
-È consentito scaricare gratuitamente il programma di installazione Vega-Setup.exe dalla
-fonte ufficiale, installare Vega e usarla su qualsiasi numero di propri computer.
+È consentito scaricare gratuitamente il programma di installazione Inna-Talk-Setup.exe dalla
+fonte ufficiale, installare Inna Talk e usarla su qualsiasi numero di propri computer.
 
 Senza il permesso scritto dell'autore è vietato:
 1. copiare, modificare, tradurre o pubblicare il codice sorgente, in tutto o in parte;
 2. decompilare il programma o ricostruirne il codice sorgente dal programma di
    installazione o dai file installati, salvo nei casi espressamente consentiti dalla legge;
-3. vendere Vega, distribuirne copie modificate o presentarla come opera propria;
-4. usare il nome «Vega» e i suoi materiali per un prodotto simile.
+3. vendere Inna Talk, distribuirne copie modificate o presentarla come opera propria;
+4. usare il nome «Inna Talk» e i suoi materiali per un prodotto simile.
 
 Il programma è fornito «così com'è», senza alcuna garanzia. L'autore non è responsabile
 per eventuali danni derivanti dal suo utilizzo.
